@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.60.0",
-    "@mdxeditor/editor": "^3.11.0",
+    "@mdxeditor/editor": "^4.0.4",
     "@phosphor-icons/react": "^2.1.7",
     "@radix-ui/react-accordion": "^1.2.12",
     "@radix-ui/react-alert-dialog": "^1.1.15",
@@ -51,7 +51,7 @@
     "file-saver": "^2",
     "input-otp": "^1.4.2",
     "lucide-react": "^0.540.0",
-    "next": "^15.4.7",
+    "next": "^15.5.18",
     "next-themes": "^0.4.6",
     "node-fetch": "^3.3.2",
     "puppeteer": "^24.15.0",
@@ -80,7 +80,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react-hooks": "^5.2.0",
     "husky": "^9.1.7",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.10",
     "prettier": "^3.6.2",
     "typescript": "^5.9.2"
   }
